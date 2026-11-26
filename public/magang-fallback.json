@@ -1,0 +1,208 @@
+[
+  {
+    "id": 1001,
+    "title": "Frontend Intern",
+    "company_name": "Nusantara Cloud",
+    "category": "Software Development",
+    "candidate_required_location": "Surabaya (Hybrid)",
+    "salary": "Rp 4.500.000",
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ]
+  },
+  {
+    "id": 1002,
+    "title": "Frontend Engineering Intern",
+    "company_name": "Bintang Commerce",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta (Remote)",
+    "salary": "Rp 6.000.000",
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS",
+      "Testing"
+    ]
+  },
+  {
+    "id": 1003,
+    "title": "Backend Intern",
+    "company_name": "Garuda FinTech",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta (Onsite)",
+    "salary": "Rp 5.500.000",
+    "tags": [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma"
+    ]
+  },
+  {
+    "id": 1004,
+    "title": "Full-Stack Web Developer Intern",
+    "company_name": "Garuda FinTech",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta (Remote)",
+    "salary": "Rp 5.000.000",
+    "tags": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "id": 1005,
+    "title": "Mobile Developer Intern",
+    "company_name": "Kalimasada Tech",
+    "category": "Software Development",
+    "candidate_required_location": "Bandung (Hybrid)",
+    "salary": "Rp 4.000.000",
+    "tags": [
+      "Kotlin",
+      "Android",
+      "REST API"
+    ]
+  },
+  {
+    "id": 1006,
+    "title": "DevOps & Cloud Infrastructure Intern",
+    "company_name": "Awanlaksa Cloud",
+    "category": "Software Development",
+    "candidate_required_location": "Surabaya (Onsite)",
+    "salary": "Rp 5.200.000",
+    "tags": [
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "CI/CD"
+    ]
+  },
+  {
+    "id": 1007,
+    "title": "Data Engineering Intern",
+    "company_name": "Samudra Analytics",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta (Remote)",
+    "salary": "Rp 6.500.000",
+    "tags": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "Spark"
+    ]
+  },
+  {
+    "id": 1008,
+    "title": "QA Engineer Intern",
+    "company_name": "Pratama Digital",
+    "category": "Software Development",
+    "candidate_required_location": "Yogyakarta (Hybrid)",
+    "salary": "Rp 3.800.000",
+    "tags": [
+      "Testing",
+      "Cypress",
+      "JavaScript"
+    ]
+  },
+  {
+    "id": 1009,
+    "title": "UI Engineer Intern",
+    "company_name": "Merapi Studio",
+    "category": "Software Development",
+    "candidate_required_location": "Yogyakarta (Remote)",
+    "salary": "Rp 4.200.000",
+    "tags": [
+      "React",
+      "CSS",
+      "Figma",
+      "Accessibility"
+    ]
+  },
+  {
+    "id": 1010,
+    "title": "Software Engineer Intern - Web Platform",
+    "company_name": "Bintang Commerce",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta (Onsite)",
+    "salary": "Rp 6.000.000",
+    "tags": [
+      "React",
+      "TypeScript",
+      "CSS",
+      "Testing"
+    ]
+  },
+  {
+    "id": 1011,
+    "title": "Machine Learning Intern",
+    "company_name": "Cendana AI",
+    "category": "Software Development",
+    "candidate_required_location": "Bandung (Remote)",
+    "salary": "Rp 7.000.000",
+    "tags": [
+      "Python",
+      "PyTorch",
+      "Pandas",
+      "SQL"
+    ]
+  },
+  {
+    "id": 1012,
+    "title": "Security Engineer Intern",
+    "company_name": "Benteng Siber",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta (Onsite)",
+    "salary": "Rp 5.800.000",
+    "tags": [
+      "Linux",
+      "Networking",
+      "Python",
+      "Burp Suite"
+    ]
+  },
+  {
+    "id": 1013,
+    "title": "Platform Engineer Intern",
+    "company_name": "Nusantara Cloud",
+    "category": "Software Development",
+    "candidate_required_location": "Surabaya (Remote)",
+    "salary": "Rp 5.000.000",
+    "tags": [
+      "Go",
+      "Docker",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "id": 1014,
+    "title": "Web Developer Intern",
+    "company_name": "Lentera Edutech",
+    "category": "Software Development",
+    "candidate_required_location": "Malang (Hybrid)",
+    "salary": "Rp 3.500.000",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ]
+  },
+  {
+    "id": 1015,
+    "title": "Product Engineer Intern",
+    "company_name": "Jagat Logistik",
+    "category": "Software Development",
+    "candidate_required_location": "Semarang (Onsite)",
+    "salary": "Rp 4.800.000",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "REST API"
+    ]
+  }
+]

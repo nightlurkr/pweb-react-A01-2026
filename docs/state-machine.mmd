@@ -1,0 +1,17 @@
+stateDiagram-v2
+    direction TB
+    [*] --> WISHLIST
+
+    WISHLIST --> APPLIED: butuh cvVersion + appliedDate
+    APPLIED --> SCREENING
+    APPLIED --> GHOSTED: diam > 14 hari
+    APPLIED --> REJECTED
+    SCREENING --> INTERVIEW: butuh interviewDateTime
+    SCREENING --> GHOSTED: diam > 14 hari
+    SCREENING --> REJECTED
+    INTERVIEW --> OFFER: butuh salaryOffer > 0 + workMode
+    INTERVIEW --> REJECTED
+    GHOSTED --> SCREENING: boleh balik
+
+    OFFER --> [*]: final
+    REJECTED --> [*]: final
