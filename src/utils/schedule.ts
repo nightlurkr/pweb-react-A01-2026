@@ -16,6 +16,20 @@ export function isRawanGhosting(app: Application, sekarang: number = Date.now())
   return selisihHari > BATAS_GHOSTING_HARI;
 }
 
+/**
+ * Immutable: kembalikan Application baru dengan lastUpdatedAt dimundurkan
+ * `hari` hari. Dipakai tombol "Simulasi +15 Hari" di War Room supaya badge
+ * Rawan Ghosting bisa diuji langsung saat demo tanpa perlu nunggu 14 hari
+ * beneran.
+ */
+export function simulasikanMundurHari(app: Application, hari: number = 15): Application {
+  const waktuBaru = new Date(new Date(app.lastUpdatedAt).getTime() - hari * SEHARI_MS);
+  return {
+    ...app,
+    lastUpdatedAt: waktuBaru.toISOString(),
+  };
+}
+
 export interface Bentrok {
   a: Application;
   b: Application;
