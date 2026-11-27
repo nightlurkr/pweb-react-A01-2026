@@ -1,0 +1,58 @@
+/* Styling untuk War Room (Fitur 3), Detail Lamaran (Fitur 4),
+   Interview Prep Timer (Fitur 5), dan Undo Toast (Fitur 6).
+   File ini sengaja terpisah dari App.css milik Orang A supaya aman
+   di-import langsung dari WarRoom.tsx tanpa bentrok/perlu edit App.css. */
+
+.war-room-pipeline__filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.war-room-pipeline__filters input[type="text"] { flex: 1; min-width: 180px; padding: 8px; }
+.war-room-pipeline__filters select { padding: 8px; }
+.war-room-pipeline__filters label { display: flex; align-items: center; gap: 4px; }
+
+.war-room-pipeline__list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.application-card { background: white; border-radius: 10px; padding: 14px 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.application-card__main { cursor: pointer; flex: 1; }
+.application-card__title { font-size: 16px; margin-bottom: 6px; }
+.application-card__meta { display: flex; gap: 10px; flex-wrap: wrap; font-size: 13px; color: #555; align-items: center; }
+.application-card__actions { display: flex; flex-direction: column; gap: 6px; }
+
+.status-badge { padding: 2px 8px; border-radius: 999px; background: #e2e8f0; font-weight: 600; }
+.match-badge { padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+.match-badge--hijau { background: #d1fae5; color: #065f46; }
+.match-badge--kuning { background: #fef3c7; color: #92400e; }
+.match-badge--merah { background: #fee2e2; color: #991b1b; }
+.ghosting-badge { background: #fecaca; color: #7f1d1d; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+
+.application-detail { background: white; border-radius: 10px; padding: 20px; }
+.application-detail__header { display: flex; justify-content: space-between; align-items: start; margin-bottom: 12px; }
+.application-detail__tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.application-detail__tabs button.is-active { background: #1d4ed8; color: white; }
+
+.transition-options { display: flex; gap: 8px; margin: 8px 0; flex-wrap: wrap; }
+.transition-options button.is-active { background: #1d4ed8; color: white; }
+.transition-form { display: flex; flex-direction: column; gap: 8px; max-width: 320px; margin: 10px 0; }
+.transition-form label { display: flex; flex-direction: column; font-size: 13px; gap: 4px; }
+.transition-actions { display: flex; gap: 8px; margin-top: 8px; }
+.error-text { color: #b91c1c; font-weight: 600; }
+
+.progress-bar { background: #e2e8f0; border-radius: 999px; height: 8px; overflow: hidden; margin: 8px 0; }
+.progress-bar__fill { background: #16a34a; height: 100%; }
+.application-detail__checklist ul, .application-detail__activity-log ul { list-style: none; padding: 0; }
+.application-detail__checklist li { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; }
+.is-done { text-decoration: line-through; color: #888; }
+.checklist-add, .activity-log-add { display: flex; gap: 8px; margin-top: 8px; }
+.checklist-add input, .activity-log-add input { flex: 1; padding: 6px; }
+
+.activity-log__time { color: #888; font-size: 12px; margin-right: 8px; }
+
+.interview-prep-timer { padding: 10px; }
+.prep-timer__header { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 10px; }
+.prep-timer__clock { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.prep-timer__clock--done { color: #b91c1c; }
+.prep-timer__question { font-size: 16px; margin-bottom: 12px; }
+.prep-timer__actions { display: flex; gap: 8px; }
+.prep-timer__notice { color: #b91c1c; }
+
+.undo-toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #1f2937; color: white; padding: 10px 16px; border-radius: 8px; display: flex; gap: 16px; align-items: center; z-index: 50; }
+.undo-toast button { background: #f59e0b; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+
+.empty-state { color: #666; text-align: center; padding: 24px; }
